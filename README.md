@@ -19,7 +19,8 @@ and now covers working with 3-channel images.
 - Loss function: CrossEntropyLoss
 
 ## How to Run
-pip install torch torchvision
+pip install -r requirements.txt
+python file_name.py
 python CIFAR_10.py
 
 The dataset is downloaded automatically to the `dados/` folder.
